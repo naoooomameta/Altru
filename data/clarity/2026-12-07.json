@@ -1,0 +1,162 @@
+{
+  "fetchedAt": "2026-12-07T00:01:00.958Z",
+  "numOfDays": 1,
+  "dimensions": {
+    "Browser": {
+      "error": "Clarity API 504 for dimension=Browser: <html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    "Device": {
+      "error": "Clarity API 504 for dimension=Device: <html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    "OS": {
+      "error": "Clarity API 504 for dimension=OS: <html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    "Country": {
+      "error": "Clarity API 504 for dimension=Country: <html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    "Source": {
+      "error": "Clarity API 504 for dimension=Source: <html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    "Medium": [
+      {
+        "metricName": "DeadClickCount",
+        "information": []
+      },
+      {
+        "metricName": "ExcessiveScroll",
+        "information": []
+      },
+      {
+        "metricName": "RageClickCount",
+        "information": []
+      },
+      {
+        "metricName": "QuickbackClick",
+        "information": []
+      },
+      {
+        "metricName": "ScriptErrorCount",
+        "information": []
+      },
+      {
+        "metricName": "ErrorClickCount",
+        "information": []
+      },
+      {
+        "metricName": "ScrollDepth",
+        "information": []
+      },
+      {
+        "metricName": "Traffic",
+        "information": [
+          {
+            "totalSessionCount": 0,
+            "totalBotSessionCount": 1,
+            "distinctUserCount": 0,
+            "pagesPerSessionPercentage": null,
+            "Medium": ""
+          }
+        ]
+      },
+      {
+        "metricName": "EngagementTime",
+        "information": []
+      }
+    ],
+    "Campaign": {
+      "error": "Clarity API 504 for dimension=Campaign: <html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    "Channel": [
+      {
+        "metricName": "DeadClickCount",
+        "information": []
+      },
+      {
+        "metricName": "ExcessiveScroll",
+        "information": []
+      },
+      {
+        "metricName": "RageClickCount",
+        "information": []
+      },
+      {
+        "metricName": "QuickbackClick",
+        "information": []
+      },
+      {
+        "metricName": "ScriptErrorCount",
+        "information": []
+      },
+      {
+        "metricName": "ErrorClickCount",
+        "information": []
+      },
+      {
+        "metricName": "ScrollDepth",
+        "information": []
+      },
+      {
+        "metricName": "Traffic",
+        "information": [
+          {
+            "totalSessionCount": 0,
+            "totalBotSessionCount": 1,
+            "distinctUserCount": 0,
+            "pagesPerSessionPercentage": null,
+            "Channel": "Other"
+          }
+        ]
+      },
+      {
+        "metricName": "EngagementTime",
+        "information": []
+      }
+    ],
+    "URL": [
+      {
+        "metricName": "DeadClickCount",
+        "information": []
+      },
+      {
+        "metricName": "ExcessiveScroll",
+        "information": []
+      },
+      {
+        "metricName": "RageClickCount",
+        "information": []
+      },
+      {
+        "metricName": "QuickbackClick",
+        "information": []
+      },
+      {
+        "metricName": "ScriptErrorCount",
+        "information": []
+      },
+      {
+        "metricName": "ErrorClickCount",
+        "information": []
+      },
+      {
+        "metricName": "ScrollDepth",
+        "information": []
+      },
+      {
+        "metricName": "Traffic",
+        "information": [
+          {
+            "totalSessionCount": 0,
+            "totalBotSessionCount": 1,
+            "distinctUserCount": 0,
+            "pagesPerSessionPercentage": null,
+            "Url": "https://altru.jp/"
+          }
+        ]
+      },
+      {
+        "metricName": "EngagementTime",
+        "information": []
+      }
+    ]
+  }
+}
